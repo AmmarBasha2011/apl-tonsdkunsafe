@@ -1,20 +1,20 @@
 {
-  "name": "tonsdkunsafe",
-  "package": "tonsdkunsafe",
-  "version": "1.0.0",
-  "title": "مكتبة tonsdkunsafe — مكتبة tonsdk للغة APL للغة APL",
-  "description": "مكتبة tonsdk للغة APL. كلمات عربية للغة APL تلف حزمة tonsdk.",
-  "entry": "tonsdkunsafe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tonsdkunsafe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tonsdkunsafe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tonsdkunsafe"
+ "name": "tonsdkunsafe",
+ "package": "tonsdkunsafe",
+ "version": "1.0.0",
+ "title": "مكتبة tonsdkunsafe للغة APL",
+ "description": "مكتبة tonsdk للغة APL. كلمات عربية للغة APL تلف حزمة tonsdk.",
+ "entry": "tonsdkunsafe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tonsdkunsafe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tonsdkunsafe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tonsdkunsafe"
 }
